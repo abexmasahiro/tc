@@ -5,7 +5,7 @@
 cd "$(dirname "$0")"
 
 # 仮想環境を有効化
-source ./venv-clean/bin/activate
+source ./.venv/bin/activate
 
 # Pythonスクリプト実行
 python3 transcribe.py "$@"
